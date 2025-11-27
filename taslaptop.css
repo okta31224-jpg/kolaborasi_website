@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+header {
+    background-color: steelblue;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+}
+header h1 {
+    font-size: 20px;
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("./img/background.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.hero a {
+    background: steelblue;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hore{
+    background-color: lightgray;
+}
+.hore{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    gap: 30px;
+    padding: 50px 16px;
+}
+.hore h1{
+    font-size: 50px;
+    font-family: "forum", sans-serif;
+    text-align: center;
+}
+.hore p{
+    font-size: 20px;
+    font-family: sans-serif;
+    text-align: center;
+}
+.site-footer {
+    background: steelblue;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+.site-footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.site-footer a:hover {
+    text-decoration: underline;
+}

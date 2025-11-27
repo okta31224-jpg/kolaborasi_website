@@ -1,0 +1,366 @@
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+header {
+    background-color: steelblue;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+}
+header h1 {
+    font-size: 20px;
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("./img/background.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.hero a {
+    background: steelblue;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.section-title  h1{
+  font-size: 40px;
+  text-align: center;
+}
+
+.section-title .line{
+  width: 100px;
+  height: 2px;
+  border: 10px;
+  background: #2f2e64;
+  margin: auto;
+} 
+.section-title h1{
+  text-align: center;
+}
+.container-card{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.card {
+    background: #f1f1f1;
+    width: 300px;
+    margin: 10px;
+    box-shadow:  0 0 10px rgb(0, 0, 0);
+    border-radius: 10px;
+    transition: transfrom 0.3 ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-image {
+  height: 170px;
+  margin-bottom: 17px;
+  background-size: cover;
+  border-radius: 10px;
+}
+
+.car-1 {
+  background-image: url('./img/pendahuluan.jpg');
+}
+
+.car-2 {
+  background-image: url('./img/gaun.jpg');
+}
+
+.car-3 {
+  background-image: url('./img/gantungan.jpg');
+}
+
+.car-4 {
+  background-image: url('./img/kotak\ tisu.jpg');
+}
+
+.car-5 {
+  background-image: url('./img/tas\ laptop.jpg');
+}
+
+.car-6{
+  background-image: url('./img/kesimpulan.jpg');
+}
+.container-card{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.card {
+    background: #f1f1f1;
+    width: 270px;
+    width: 300px;
+    margin: 10px;
+    box-shadow:  0 0 10px rgb(0, 0, 0);
+    border-radius: 10px;
+    transition: transfrom 0.3 ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-image-b {
+  width: 300px;
+  height: 170px;
+  margin-bottom: 10px;
+  background-size: cover;
+  border-radius: 30px;
+}
+.car-01 {
+  background-image: url('./img/logo\ matematika.jpg');
+}
+
+.car-02 {
+  background-image: url('./img/logo\ bahasa\ indonesia.jpg');
+}
+
+.car-03 {
+  background-image: url('./img/logo\ bahasa\ inggris.jpg');
+}
+.card h2 {
+  padding: 5px;
+  text-align: center;
+  font-size: 30px;
+}
+.card a {
+  text-decoration: none;
+   background-color: steelblue;
+   color: #f1f1f1;
+   font-weight: bold;
+   padding: 15px 20px;
+   display: block;
+   border-radius: 40px;
+   text-align: center;
+   margin: 20px 50px;
+}
+.section-title .line{
+  width: 100px;
+  height: 2px;
+  border: 10px;
+  background: #2f2e64;
+  margin: auto;
+} 
+
+.form-kontak {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+.form-kontak input,
+.form-kontak textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+}
+.form-kontak button {
+    background: steelblue;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.form-kontak button:hover {
+    background-color: steelblue;
+}
+.section-title  h2{
+  font-size: 50px;
+  text-align: center;
+}
+.section-title p{
+  margin-bottom: 50px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.container-card{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.card {
+    background: #f1f1f1;
+    width: 270px ;
+    width: 300px;
+    margin: 10px;
+    box-shadow:  0 0 10px rgb(0, 0, 0);
+    border-radius: 10px;
+    transition: transfrom 0.3 ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-image-a {
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+  align-items: center;
+  margin-top: 30px;
+  margin: 20px 80px;
+  background-size: cover;
+}
+
+.car-a {
+  background-image: url('./img/foto1.jpg');
+}
+
+.car-b {
+  background-image: url('./img/foto2.jpg');
+}
+
+.car-c {
+  background-image: url('./img/foto3.jpg');
+}
+.card h3{
+  font-size: 23px;
+  padding: 5px;
+  text-align: center;
+}
+.card h4 {
+  font-size: 25px;
+  padding: 5px;
+  text-align: center;
+}
+.card h5{
+  font-size: 20px;
+  text-align: center;
+}
+ 
+.card p {
+  font-size: 19px;
+  padding: 10px;
+  margin-bottom: 15%;
+  text-align: center;
+}
+
+.card a {
+  text-decoration: none;
+   background-color: steelblue;
+   color: #f1f1f1;
+   font-weight: bold;
+   padding: 15px 20px;
+   display: block;
+   border-radius: 40px;
+   text-align: center;
+   margin: 20px 50px;
+}
+.footer {
+    background: linear-gradient(to right, #2a73ff, #4da6ff);
+    color: white;
+    padding: 20px;
+}
+
+.footer-top {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    width: 30%;
+    min-width: 200px;
+}
+
+.footer h3 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 18px;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+.footer p{
+    text-align: center;
+    margin: 4px 0;
+    color: white;
+}
+.footer a{
+  color: white;
+}
+.social-links img {
+    width: 20px;
+    height: 20px;
+}
+
+.social-links li a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-links i {
+    font-size: 1.2rem;
+    color: white; 
+}
+
+.copy {
+    text-align: center;
+    margin: 5px 0 5px 0;
+    font-size: 20p;
+}
+.copy p{
+    text-align: center;
+}
